@@ -40,6 +40,12 @@
         android:title="@string/doze_on_charge_title"
         android:summary="@string/doze_on_charge_summary" />
 
+    <com.infinity.support.preferences.SystemSettingSwitchPreference
+        android:key="aod_battery_info"
+        android:title="@string/aod_battery_info_title"
+        android:summary="@string/aod_battery_info_summary"
+        android:defaultValue="true" />
+
     <com.infinity.support.preferences.SecureSettingSwitchPreference
         android:key="doze_peek"
         android:title="@string/doze_peek_title"
@@ -54,7 +60,6 @@
         android:defaultValue="5"
         android:dependency="doze_peek"
         android:summary="%s" />
-
 
     <com.infinity.support.preferences.SecureSettingSwitchPreference
         android:key="custom_doze_brightness"
@@ -72,6 +77,36 @@
         settings:units="%"
         settings:interval="1"
         android:dependency="custom_doze_brightness" />
+
+    <PreferenceCategory
+        android:key="aod_brightness_category"
+        android:title="@string/aod_brightness_category_title">
+
+        <com.infinity.support.preferences.SystemSettingSeekBarPreference
+            android:key="aod_low_brightness"
+            android:title="@string/aod_low_brightness_title"
+            android:summary="@string/aod_low_brightness_summary"
+            android:defaultValue="8"
+            android:max="255"
+            settings:min="1"
+            settings:interval="1" />
+
+        <com.infinity.support.preferences.SystemSettingSeekBarPreference
+            android:key="aod_high_brightness"
+            android:title="@string/aod_high_brightness_title"
+            android:summary="@string/aod_high_brightness_summary"
+            android:defaultValue="60"
+            android:max="255"
+            settings:min="1"
+            settings:interval="1" />
+
+        <com.infinity.support.preferences.SystemSettingSwitchPreference
+            android:key="aod_pickup_brightness_boost"
+            android:title="@string/aod_pickup_brightness_boost_title"
+            android:summary="@string/aod_pickup_brightness_boost_summary"
+            android:defaultValue="false" />
+
+    </PreferenceCategory>
 
     <lineageos.preference.RemotePreference
         android:key="doze_device_settings"

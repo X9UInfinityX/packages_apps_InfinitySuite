@@ -943,6 +943,8 @@
     <!-- Doze on charge -->
     <string name="doze_on_charge_title">Always show when charging</string>
     <string name="doze_on_charge_summary">Display device is charging</string>
+    <string name="aod_battery_info_title">Battery information</string>
+    <string name="aod_battery_info_summary">Show battery level and charging information on the always-on display</string>
 
     <!-- Radio Info -->
     <string name="radio_info_title">Radio info</string>
@@ -997,6 +999,10 @@
     <string name="statusbar_extra_padding_start_title">Start padding</string>
     <string name="statusbar_extra_padding_top_title">Top padding</string>
     <string name="statusbar_extra_padding_end_title">End padding</string>
+    <string name="statusbar_expanded_extra_padding_category">Expanded extra padding</string>
+    <string name="statusbar_expanded_extra_padding_start_title">Expanded start padding</string>
+    <string name="statusbar_expanded_extra_padding_top_title">Expanded top padding</string>
+    <string name="statusbar_expanded_extra_padding_end_title">Expanded end padding</string>
 
     <string name="wifi_per_connection_random_mac_addr">Use per-connection randomized MAC (default)</string>
     <string name="wifi_per_network_random_mac_addr">Use per-network randomized MAC</string>
