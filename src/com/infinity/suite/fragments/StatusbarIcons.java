@@ -78,7 +78,7 @@ public class StatusbarIcons extends SettingsPreferenceFragment {
         super.onCreate(savedInstanceState);
         getActivity().setTitle(R.string.theme_customization_icon_pack_title);
 
-        mThemeUtils = ThemeUtils.getInstance(getActivity());
+        mThemeUtils = ThemeUtils.getInstance(requireContext());
         mPkgs = mThemeUtils.getOverlayPackagesForCategory(mCategory, "android");
 
         if (savedInstanceState != null) {

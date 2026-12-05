@@ -88,7 +88,7 @@ public class IconShapes extends SettingsPreferenceFragment {
         super.onCreate(savedInstanceState);
         getActivity().setTitle(R.string.theme_customization_icon_shape_title);
 
-        mThemeUtils = ThemeUtils.getInstance(getActivity());
+        mThemeUtils = ThemeUtils.getInstance(requireContext());
         mPkgs = mThemeUtils.getOverlayPackagesForCategory(mCategory, "android");
 
         if (savedInstanceState != null) {

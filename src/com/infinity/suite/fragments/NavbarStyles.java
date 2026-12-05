@@ -68,7 +68,7 @@ public class NavbarStyles extends SettingsPreferenceFragment {
         super.onCreate(savedInstanceState);
         getActivity().setTitle(R.string.theme_customization_icon_pack_title);
 
-        mThemeUtils = ThemeUtils.getInstance(getActivity());
+        mThemeUtils = ThemeUtils.getInstance(requireContext());
         mPkgs = mThemeUtils.getOverlayPackagesForCategory(mCategory, "com.android.launcher3");
 
         if (savedInstanceState != null) {

@@ -60,7 +60,7 @@ public class FontStyle extends SettingsPreferenceFragment implements
 
         addPreferencesFromResource(R.xml.font_style);
 
-        mThemeUtils = ThemeUtils.getInstance(getActivity());
+        mThemeUtils = ThemeUtils.getInstance(requireContext());
         mFontInstaller = new ExternalFontInstaller(getActivity());
 
         mFontModePref = findPreference(KEY_FONT_MODE);
